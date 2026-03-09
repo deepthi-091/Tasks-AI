@@ -1,0 +1,4 @@
+body{font-family:'Poppins',sans-serif;background:linear-gradient(135deg,#c8e6c9,#a5d6a7);display:flex;justify-content:center;align-items:center;min-height:100vh;}
+.tooltip-container{display:flex;flex-direction:column;gap:15px;}
+button{padding:10px 15px;border:none;border-radius:8px;background:#00796b;color:#fff;cursor:pointer;}
+#tooltip{position:absolute;background:#4caf50;color:#fff;padding:5px 10px;border-radius:6px;opacity:0;pointer-events:none;transition:opacity 0.2s;font-size:14px;}

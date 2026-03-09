@@ -1,0 +1,9 @@
+body{font-family:'Poppins',sans-serif;margin:0;background:linear-gradient(135deg,#c8e6c9,#a5d6a7);display:flex;justify-content:center;align-items:center;min-height:100vh;}
+.carousel-container{position:relative;width:80%;max-width:500px;background:#fff;padding:20px;border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,0.1);}
+.carousel{overflow:hidden;display:flex;}
+.slide{min-width:100%;padding:40px;text-align:center;font-weight:600;transition:transform 0.5s; border-radius:12px;background:linear-gradient(135deg,#00796b,#004d40);color:#fff;}
+button{position:absolute;top:50%;transform:translateY(-50%);background:#00796b;color:#fff;border:none;padding:10px;border-radius:8px;cursor:pointer;}
+#prev{left:-50px;} #next{right:-50px;}
+.dots{text-align:center;margin-top:10px;}
+.dots span{height:12px;width:12px;margin:0 4px;background:#ccc;border-radius:50%;display:inline-block;cursor:pointer;}
+.dots span.active{background:#004d40;}

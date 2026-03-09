@@ -1,0 +1,9 @@
+body{font-family:'Poppins',sans-serif;background:linear-gradient(135deg,#ffecb3,#ffe082);display:flex;justify-content:center;align-items:center;min-height:100vh;}
+.container{background:#fff;padding:20px;border-radius:16px;box-shadow:0 8px 20px rgba(0,0,0,0.1);width:300px;}
+.progress{background:#e0e0e0;height:8px;border-radius:4px;margin-bottom:15px;}
+#progressbar{background:linear-gradient(135deg,#f57c00,#ef6c00);height:100%;width:33%;border-radius:4px;transition:width 0.3s;}
+.step{display:none;}
+.step.active{display:block;}
+input{width:100%;padding:8px;margin-bottom:10px;border-radius:8px;border:1px solid #ccc;}
+.controls{display:flex;justify-content:space-between;}
+.controls button{padding:8px 12px;border:none;border-radius:8px;background:#ef6c00;color:#fff;cursor:pointer;}

@@ -1,0 +1,6 @@
+body{font-family:'Poppins',sans-serif;background:linear-gradient(135deg,#c5cae9,#9fa8da);display:flex;justify-content:center;align-items:center;min-height:100vh;margin:0;}
+.container{background:#fff;padding:20px;border-radius:16px;box-shadow:0 8px 20px rgba(0,0,0,0.1);}
+table{border-collapse:collapse;width:100%;text-align:left;}
+th,td{padding:10px;border-bottom:1px solid #ccc;position:relative;}
+td:hover{background:#e8eaf6;cursor:pointer;}
+td input{width:100%;box-sizing:border-box;}

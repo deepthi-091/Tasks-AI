@@ -1,0 +1,8 @@
+body{font-family:'Poppins',sans-serif; transition:background 0.3s,color 0.3s;margin:0;padding:0;}
+header{padding:20px;text-align:center;}
+button{padding:10px 20px;border:none;border-radius:8px;cursor:pointer;}
+body.light{background:linear-gradient(135deg,#fff9c4,#fff59d);color:#5d4037;}
+body.light button{background:#fbc02d;color:#fff;}
+body.dark{background:linear-gradient(135deg,#263238,#37474f);color:#cfd8dc;}
+body.dark button{background:#607d8b;color:#fff;}
+main{padding:30px;text-align:center;}

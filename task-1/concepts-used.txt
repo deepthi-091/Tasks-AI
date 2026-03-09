@@ -1,0 +1,10 @@
+HTML semantic tags
+2️⃣ CSS Flexbox
+3️⃣ CSS pseudo elements
+4️⃣ Responsive design (media queries)
+5️⃣ DOM selection
+6️⃣ Event listeners
+7️⃣ ClassList manipulation
+8️⃣ Scroll events
+9️⃣ Element position properties
+🔟 UI interaction patterns

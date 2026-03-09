@@ -1,0 +1,5 @@
+body{font-family:'Poppins',sans-serif;background:linear-gradient(135deg,#f3e5f5,#e1bee7);display:flex;justify-content:center;align-items:center;min-height:100vh;}
+.char-container{background:#fff;padding:25px;border-radius:16px;box-shadow:0 8px 20px rgba(0,0,0,0.1);width:350px;text-align:center;}
+textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #ba68c8;resize:none;}
+#counter{margin-top:10px;font-weight:600;}
+.warning{color:#d32f2f;}

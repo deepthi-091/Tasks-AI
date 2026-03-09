@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tabbed Content Interface</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<div class="tab-container">
+  <h1>Tabbed Content Interface</h1>
+
+  <!-- Tabs -->
+  <div role="tablist" aria-label="Sample Tabs" class="tabs">
+    <button role="tab" aria-selected="true" aria-controls="panel1" id="tab1" class="tab active" tabindex="0">Tab 1</button>
+    <button role="tab" aria-selected="false" aria-controls="panel2" id="tab2" class="tab" tabindex="-1">Tab 2</button>
+    <button role="tab" aria-selected="false" aria-controls="panel3" id="tab3" class="tab" tabindex="-1">Tab 3</button>
+    <button role="tab" aria-selected="false" aria-controls="panel4" id="tab4" class="tab" tabindex="-1">Tab 4</button>
+  </div>
+
+  <!-- Panels -->
+  <div class="tab-panels">
+    <div role="tabpanel" id="panel1" aria-labelledby="tab1" class="tab-panel active">
+      <p>This is the content for Tab 1. You can put any content here including text, images, or other HTML elements.</p>
+    </div>
+    <div role="tabpanel" id="panel2" aria-labelledby="tab2" class="tab-panel">
+      <p>This is the content for Tab 2. Only one panel is visible at a time.</p>
+    </div>
+    <div role="tabpanel" id="panel3" aria-labelledby="tab3" class="tab-panel">
+      <p>This is the content for Tab 3. Keyboard navigation works: left/right arrows, Home, End.</p>
+    </div>
+    <div role="tabpanel" id="panel4" aria-labelledby="tab4" class="tab-panel">
+      <p>This is the content for Tab 4. Tabs are accessible and responsive.</p>
+    </div>
+  </div>
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>

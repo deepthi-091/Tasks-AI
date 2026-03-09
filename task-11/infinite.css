@@ -1,0 +1,13 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #e0f7fa, #b2ebf2);
+  margin:0; padding:0; min-height:100vh;
+}
+.feed-container { max-width:600px; margin:0 auto; padding:30px 15px; }
+h1 { text-align:center; color:#00796b; margin-bottom:20px; }
+.card {
+  background:#ffffff; border-radius:12px; padding:15px; margin-bottom:15px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1); transition: transform 0.2s;
+}
+.card:hover { transform: translateY(-2px); }
+#loading { text-align:center; padding:10px; color:#00796b; display:none; }

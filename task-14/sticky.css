@@ -1,0 +1,8 @@
+body{margin:0;font-family:'Poppins',sans-serif;}
+header{
+  position:sticky; top:0; background:linear-gradient(135deg,#f9fbe7,#dcedc8);
+  padding:20px; text-align:center; font-weight:600; transition:box-shadow 0.3s;
+}
+header.shadow{ box-shadow:0 4px 15px rgba(0,0,0,0.2);}
+.hero{height:400px; background:linear-gradient(135deg,#c8e6c9,#a5d6a7);}
+.content{padding:20px;}

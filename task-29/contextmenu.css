@@ -1,0 +1,5 @@
+body{font-family:'Poppins',sans-serif;background:linear-gradient(135deg,#ffe0b2,#ffcc80);margin:0;height:100vh;display:flex;justify-content:center;align-items:center;}
+.container{text-align:center;}
+#context-menu{position:absolute;background:#fff;list-style:none;padding:5px 0;margin:0;border-radius:8px;box-shadow:0 4px 10px rgba(0,0,0,0.2);display:none;z-index:1000;}
+#context-menu li{padding:8px 15px;cursor:pointer;}
+#context-menu li:hover{background:#f57c00;color:#fff;}

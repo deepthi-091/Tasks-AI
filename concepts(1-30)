@@ -1,0 +1,334 @@
+Frontend Tasks Concepts Roadmap (1–30)
+1. Active Menu Item
+
+Event listeners (click)
+
+DOM manipulation (classList.add/remove)
+
+Prevent default behavior (e.preventDefault())
+
+CSS transitions & active state styling
+
+2. FAQ Accordion
+
+Event delegation
+
+Toggle visibility (display or max-height)
+
+CSS transitions for slide effects
+
+Maintaining single-open state
+
+Accessibility (aria-expanded)
+
+3. Tabbed Content Interface
+
+Click events and tab switching
+
+Keyboard accessibility (Arrow keys, Home/End)
+
+ARIA attributes (role="tablist", aria-selected)
+
+Conditional rendering of active panels
+
+4. Dynamic To-Do List
+
+Event delegation for list items
+
+Creating and appending DOM elements dynamically
+
+Toggling completed state (CSS class)
+
+Removing items from DOM
+
+Handling input values
+
+5. Sortable Table
+
+Table DOM traversal (thead, tbody)
+
+Sorting arrays of objects
+
+Type-aware sorting (numbers vs strings)
+
+Toggling sort direction
+
+Updating DOM after sort
+
+6. Live Search Filter
+
+Input events (input)
+
+Filtering DOM elements based on text
+
+Case-insensitive matching
+
+Highlight matching substring
+
+CSS for dynamic highlights
+
+7. Custom Modal Dialog
+
+Modal open/close logic
+
+Focus management (trap focus inside modal)
+
+Overlay click handling
+
+ESC key handling
+
+Preventing body scroll
+
+8. Image Gallery with Thumbnails
+
+Click events for thumbnails
+
+Updating single main image dynamically
+
+Adding active class for selected thumbnail
+
+Preloading images to prevent flicker
+
+Caption update
+
+9. Drag-and-Drop Reorderable List
+
+HTML5 Drag & Drop API
+
+Drag events (dragstart, dragover, drop)
+
+DOM reordering
+
+Keyboard accessibility (move up/down)
+
+Updating order in DOM
+
+10. Editable Shopping Cart Quantity
+
+Input event handling
+
+Parsing and validating numeric input
+
+Updating subtotal and grand total
+
+Disabling checkout if total = 0
+
+State persistence in DOM
+
+11. Infinite Scroll Feed
+
+Intersection Observer API
+
+Detecting when sentinel enters viewport
+
+Dynamically appending content
+
+Simulating network delay (setTimeout)
+
+Lazy-loading logic
+
+12. Form Validation
+
+Input validation (required, regex)
+
+Real-time inline validation
+
+Summarizing errors on submit
+
+Prevent default form submission
+
+Scroll to first error
+
+13. Copy-to-Clipboard with Tooltip
+
+Clipboard API (navigator.clipboard.writeText)
+
+Showing/hiding tooltip
+
+Auto-dismiss logic (setTimeout)
+
+Positioning tooltip near button
+
+14. Sticky Header with Shadow
+
+CSS sticky positioning
+
+Scroll event listener
+
+Adding/removing shadow class
+
+Threshold detection
+
+15. Theme Toggle (Light/Dark)
+
+CSS custom properties / classes
+
+Event handling for toggle
+
+LocalStorage for persistence
+
+Respecting system preference
+
+16. Multi-Select Tags Input
+
+Handling Enter key
+
+Creating/removing tag elements
+
+Maintaining a hidden input for form submission
+
+Preventing duplicate tags
+
+Backspace handling for last tag
+
+17. Collapsible Sidebar with Nested Items
+
+Toggle nested lists
+
+Storing open/close state in localStorage
+
+CSS transitions for smooth expand/collapse
+
+Recursive DOM traversal
+
+18. Countdown Timer with Progress Bar
+
+setInterval for time updates
+
+Pausing/resuming timer
+
+Updating progress bar width
+
+DOM manipulation for displayed time
+
+Disabling controls on finish
+
+19. Real-Time Character Counter
+
+Input/textarea event handling
+
+Calculating remaining characters
+
+Warning color at 80% usage
+
+Preventing input beyond max length
+
+20. Tooltip System with Delegation
+
+Event delegation (mouseover, focus, mouseout, blur)
+
+Single reusable tooltip element
+
+Position calculation (near target)
+
+Handling scroll/resize repositioning
+
+21. Card Flip on Hover/Click
+
+CSS 3D transforms (rotateY)
+
+Hover vs click/tap handling
+
+Mobile touch fallback
+
+Smooth transition effects
+
+22. Master Checkbox with Indeterminate
+
+Checkbox state management
+
+indeterminate property
+
+Computing master checkbox from child checkboxes
+
+Event delegation for multiple checkboxes
+
+23. Notification Center (Dismiss + Undo)
+
+Creating/removing notification elements
+
+Undo logic using array stack
+
+Timeout for auto-dismiss
+
+Animation/transition for dismiss
+
+24. Inline Table Cell Editing
+
+Double-click event
+
+Transforming a table cell into an input field
+
+Save on Enter / Cancel on Escape
+
+Update cell content dynamically
+
+Hover UI for edit icon
+
+25. Virtualized List (Performance)
+
+Calculating visible items based on scroll
+
+Spacer elements to maintain scroll height
+
+Dynamically rendering only visible items
+
+Efficient DOM updates for performance
+
+26. Content Sections Table of Contents (ScrollSpy)
+
+Generating TOC from headings
+
+Smooth scroll on click
+
+ScrollSpy logic for active section
+
+Updating active class dynamically
+
+27. Accessible Carousel (No Autoplay)
+
+Prev/Next navigation
+
+Pagination dots
+
+Keyboard accessibility
+
+Showing one slide at a time
+
+ARIA attributes for accessibility
+
+28. Form Wizard (Multi-Step)
+
+Step navigation (Next/Back)
+
+Progress bar updates
+
+Step-wise validation
+
+Final review step
+
+Conditional rendering of step content
+
+29. Context Menu (Right-Click)
+
+Custom right-click (contextmenu) event
+
+Positioning menu at cursor
+
+Closing menu on click elsewhere or ESC
+
+Dynamic menu options per target
+
+Viewport boundary handling
+
+30. Mutation Observer Logger
+
+MutationObserver API
+
+Observing childList, attributes, subtree
+
+Batching updates
+
+Pause/resume observation
+
+DOM log display

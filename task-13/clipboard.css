@@ -1,0 +1,7 @@
+body { font-family:'Poppins',sans-serif; background:linear-gradient(135deg,#d1c4e9,#b39ddb); min-height:100vh; display:flex; justify-content:center; align-items:center; }
+.clipboard-container{ text-align:center; background:#fff; padding:30px; border-radius:16px; box-shadow:0 8px 20px rgba(0,0,0,0.1);}
+h1{ color:#512da8; margin-bottom:15px;}
+.copy-box{ position:relative; display:inline-block;}
+#copy-btn{ margin-left:10px; padding:8px 15px; background:linear-gradient(45deg,#512da8,#673ab7); color:#fff; border:none; border-radius:8px; cursor:pointer; }
+#tooltip{ position:absolute; top:-35px; left:50%; transform:translateX(-50%); background:#4caf50; color:#fff; padding:5px 10px; border-radius:6px; opacity:0; pointer-events:none; transition:opacity 0.3s;}
+#tooltip.show{opacity:1;}

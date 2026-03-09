@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Form Wizard</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="formwizard.css">
+</head>
+<body>
+<div class="container">
+  <h1>Form Wizard</h1>
+  <div class="progress"><div id="progressbar"></div></div>
+  <form id="wizard">
+    <div class="step active">
+      <input type="text" placeholder="Name" required>
+    </div>
+    <div class="step">
+      <input type="email" placeholder="Email" required>
+    </div>
+    <div class="step">
+      <input type="password" placeholder="Password" required>
+    </div>
+    <div class="controls">
+      <button type="button" id="prev">Back</button>
+      <button type="button" id="next">Next</button>
+    </div>
+  </form>
+</div>
+<script src="formwizard.js"></script>
+</body>
+</html>

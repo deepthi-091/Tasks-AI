@@ -1,0 +1,9 @@
+body { font-family:'Poppins',sans-serif; background:linear-gradient(135deg,#fff3e0,#ffe0b2); min-height:100vh; padding:30px; }
+.form-container{ max-width:400px; margin:0 auto; background:#fff; border-radius:16px; padding:25px; box-shadow:0 8px 20px rgba(0,0,0,0.1);}
+h1{ text-align:center; color:#e65100; margin-bottom:20px;}
+.form-group{ margin-bottom:15px; position:relative;}
+input[type=text],input[type=email],input[type=password]{ width:100%; padding:10px; border-radius:8px; border:1px solid #ffcc80;}
+input:focus{ border-color:#ff9800; outline:none;}
+.error{ color:#d32f2f; font-size:13px; display:block; margin-top:3px;}
+button{ width:100%; padding:12px; background:linear-gradient(45deg,#ff9800,#ff5722); color:#fff; border:none; border-radius:8px; cursor:pointer;}
+#summary{margin-top:15px;color:#d32f2f;font-weight:600;}

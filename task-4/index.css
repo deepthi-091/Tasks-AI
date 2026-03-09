@@ -1,0 +1,132 @@
+/* Reset & Font */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #fdf6fb, #fff0f5);
+  min-height: 100vh;
+  padding: 50px 20px;
+}
+
+/* Container */
+.todo-container {
+  max-width: 600px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  padding: 30px 25px;
+  transition: transform 0.3s;
+}
+
+.todo-container:hover {
+  transform: translateY(-3px);
+}
+
+.todo-container h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 700;
+  color: #6a5cff;
+}
+
+/* Input group */
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#todo-input {
+  flex: 1;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #e0d7ff;
+  font-size: 16px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+#todo-input:focus {
+  border-color: #6a5cff;
+  box-shadow: 0 0 6px rgba(106,92,255,0.3);
+}
+
+#add-btn {
+  padding: 12px 20px;
+  border: none;
+  background: #ff4d6d;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+#add-btn:hover {
+  background: #ff6f8f;
+  transform: translateY(-2px);
+}
+
+/* To-Do List */
+.todo-list {
+  list-style: none;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 15px;
+  background: #ffedf3;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  align-items: center;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.todo-item:hover {
+  background: #ffa3ff;
+  transform: translateY(-2px);
+}
+
+.todo-item.completed span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* Delete button */
+.delete-btn {
+  background: #ff4d6d;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.delete-btn:hover {
+  background: #ff6f8f;
+  transform: scale(1.1);
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .input-group {
+    flex-direction: column;
+  }
+
+  #add-btn {
+    width: 100%;
+  }
+}
